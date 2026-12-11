@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CINEFX: cinematic camera effects, lighting and a follow camera for Unreal Engine 5</title>
+<meta name="description" content="185 camera and film effects, 93 lighting presets and a follow camera for Unreal Engine 5.8. Try free for 2 days, then $25 once.">
+<meta name="theme-color" content="#0b0a09">
+<meta property="og:title" content="CINEFX: cinematic camera effects, lighting and a follow camera for Unreal Engine 5">
+<meta property="og:description" content="185 camera and film effects, 93 lighting presets and a follow camera for Unreal Engine 5.8. Try free for 2 days, then $25 once.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://cinefxplug.github.io/img/big-epic.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="CINEFX home"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="7" width="28" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="2.5"/><rect x="2" y="7" width="28" height="4" fill="currentColor"/><rect x="2" y="21" width="28" height="4" fill="currentColor"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg>CINEFX</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#looks">Looks</a></li>
+        <li><a href="#lighting">Lighting</a></li>
+        <li><a href="#camera">Follow camera</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="https://github.com/Cinefxplug/Cinefxplug.github.io/tree/main/docs">Docs</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-buy btn-sm" href="https://buy.polar.sh/polar_cl_odTdWkFlf7uFHRYDc3b5xqJ2LQ4CSzVSsHna625a7qO">Buy <span class="price">$25</span></a>
+  </div>
+</header>
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>Make every shot in Unreal look like <em>cinema</em>.</h1>
+      <p class="lede"><b>185 camera and film effects, 93 lighting presets and a follow camera</b>, all inside the Unreal editor. What you see in the viewport is exactly what Movie Render Queue renders.</p>
+      <div class="ctas">
+      <a class="btn btn-buy" href="https://buy.polar.sh/polar_cl_odTdWkFlf7uFHRYDc3b5xqJ2LQ4CSzVSsHna625a7qO">Buy once <span class="price">$25</span></a>
+      <a class="btn btn-ghost" href="https://github.com/Cinefxplug/Cinefxplug.github.io/releases/latest"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10M5 8.5l5 5 5-5M4 17h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Try free for 2 days</a>
+    </div>
+      <ul class="trust">
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3.5 10.5l4 4.2L16.5 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Unreal Engine 5.8</li>
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3.5 10.5l4 4.2L16.5 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>One payment, no subscription</li>
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3.5 10.5l4 4.2L16.5 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Packaged games never locked</li>
+      </ul>
+    </div>
+    <figure class="monitor">
+      <div class="screen reel" id="reel">
+        <img src="img/big-epic.jpg" width="1600" height="900" alt="" data-name="Epic Cinema" class=on><img src="img/big-vintage.jpg" width="1600" height="900" alt="" data-name="Vintage Film" loading=lazy><img src="img/big-dream.jpg" width="1600" height="900" alt="" data-name="Dream Sequence" loading=lazy><img src="img/big-thriller.jpg" width="1600" height="900" alt="" data-name="Psychological Thriller" loading=lazy><img src="img/big-musicvideo.jpg" width="1600" height="900" alt="" data-name="Music Video" loading=lazy><img src="img/big-scifi.jpg" width="1600" height="900" alt="" data-name="Sci-Fi Reality" loading=lazy><img src="img/big-luxury.jpg" width="1600" height="900" alt="" data-name="Luxury Commercial" loading=lazy><img src="img/big-western.jpg" width="1600" height="900" alt="" data-name="Golden Western" loading=lazy><img src="img/big-nightops.jpg" width="1600" height="900" alt="" data-name="Night Ops" loading=lazy>
+        <div class="hud" aria-hidden="true">
+          <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+          <span class="rec">MRQ render</span>
+          <span class="look-now">Look · <b id="reel-name">Epic Cinema</b></span>
+          <span class="tc" id="reel-tc">00:00:00:00</span>
+        </div>
+      </div>
+      <div class="reel-tabs" role="group" aria-label="Choose a look"><button type="button" aria-pressed="true" data-i="0">Epic Cinema</button><button type="button" aria-pressed="false" data-i="1">Vintage Film</button><button type="button" aria-pressed="false" data-i="2">Dream Sequence</button><button type="button" aria-pressed="false" data-i="3">Psychological Thriller</button><button type="button" aria-pressed="false" data-i="4">Music Video</button><button type="button" aria-pressed="false" data-i="5">Sci-Fi Reality</button><button type="button" aria-pressed="false" data-i="6">Luxury Commercial</button><button type="button" aria-pressed="false" data-i="7">Golden Western</button><button type="button" aria-pressed="false" data-i="8">Night Ops</button></div>
+      <figcaption>One scene, nine built-in looks. Every frame is an unedited Movie Render Queue render.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track"><ul><li>Anamorphic Lens</li><li>Dolly Zoom (Vertigo)</li><li>Halation</li><li>Rack Focus</li><li>Whip Pan</li><li>Light Leak</li><li>Bleach Bypass</li><li>Tilt-Shift Focus</li><li>Crash Zoom</li><li>Volumetric Light Rays</li><li>16mm Film</li><li>Split Diopter</li><li>Long Exposure</li><li>Neon Glow</li><li>Heat Haze</li><li>Steadicam Float</li><li>Teal and Orange</li><li>Frame Stutter</li><li>Focus Breathing</li><li>VHS Look</li><li>God Rays</li><li>Handheld Camera</li><li>Chromatic Aberration</li><li>Letterbox 2.39:1</li><li>Digital Glitch</li><li>Speed Ramp</li></ul><ul><li>Anamorphic Lens</li><li>Dolly Zoom (Vertigo)</li><li>Halation</li><li>Rack Focus</li><li>Whip Pan</li><li>Light Leak</li><li>Bleach Bypass</li><li>Tilt-Shift Focus</li><li>Crash Zoom</li><li>Volumetric Light Rays</li><li>16mm Film</li><li>Split Diopter</li><li>Long Exposure</li><li>Neon Glow</li><li>Heat Haze</li><li>Steadicam Float</li><li>Teal and Orange</li><li>Frame Stutter</li><li>Focus Breathing</li><li>VHS Look</li><li>God Rays</li><li>Handheld Camera</li><li>Chromatic Aberration</li><li>Letterbox 2.39:1</li><li>Digital Glitch</li><li>Speed Ramp</li></ul></div></div>
+
+<section class="section" id="looks">
+  <div class="wrap">
+    <div class="section-title reveal">
+      <h2>Drag to see what <em>one click</em> does.</h2>
+      <p>Each look is a stack of real effects you can open, tweak and save as your own. The scene underneath never changes.</p>
+    </div>
+    <div class="compare-layout reveal">
+      <div>
+        <div class="wipe" id="wipe">
+          <img src="img/big-baseline.jpg" width="1600" height="900" alt="A MetaHuman at a night-time street restaurant, without CINEFX">
+          <img class="after" id="wipe-after" src="img/big-epic.jpg" width="1600" height="900" alt="The same shot with the Epic Cinema look">
+          <span class="handle" aria-hidden="true"></span>
+          <span class="tag l" aria-hidden="true">Without</span>
+          <span class="tag r" aria-hidden="true">With CINEFX</span>
+          <input type="range" min="0" max="100" value="50" aria-label="Compare without and with CINEFX">
+        </div>
+        <div class="stack" aria-live="polite">
+          <span class="meta" id="stack-meta">6 effects on the stack</span>
+          <h3 id="stack-name">Epic Cinema</h3>
+          <p id="stack-desc">Anamorphic blockbuster: scope matte, teal-orange grade, blue streaks, clean 35mm grain and soft halation.</p>
+          <ul class="chips" id="stack-chips"><li>Anamorphic Lens</li><li>Anamorphic Streaks</li><li>Halation</li><li>Teal and Orange</li><li>35mm Modern</li><li>Letterbox 2.39:1</li></ul>
+        </div>
+      </div>
+      <ul class="look-list" aria-label="Looks"><li><button type="button" aria-pressed="true" data-key="epic"><img src="img/look-epic.jpg" width="480" height="270" alt="" loading="lazy"><span>Epic Cinema</span></button></li><li><button type="button" aria-pressed="false" data-key="vintage"><img src="img/look-vintage.jpg" width="480" height="270" alt="" loading="lazy"><span>Vintage Film</span></button></li><li><button type="button" aria-pressed="false" data-key="dream"><img src="img/look-dream.jpg" width="480" height="270" alt="" loading="lazy"><span>Dream Sequence</span></button></li><li><button type="button" aria-pressed="false" data-key="thriller"><img src="img/look-thriller.jpg" width="480" height="270" alt="" loading="lazy"><span>Psychological Thriller</span></button></li><li><button type="button" aria-pressed="false" data-key="musicvideo"><img src="img/look-musicvideo.jpg" width="480" height="270" alt="" loading="lazy"><span>Music Video</span></button></li><li><button type="button" aria-pressed="false" data-key="scifi"><img src="img/look-scifi.jpg" width="480" height="270" alt="" loading="lazy"><span>Sci-Fi Reality</span></button></li><li><button type="button" aria-pressed="false" data-key="luxury"><img src="img/look-luxury.jpg" width="480" height="270" alt="" loading="lazy"><span>Luxury Commercial</span></button></li><li><button type="button" aria-pressed="false" data-key="western"><img src="img/look-western.jpg" width="480" height="270" alt="" loading="lazy"><span>Golden Western</span></button></li><li><button type="button" aria-pressed="false" data-key="nightops"><img src="img/look-nightops.jpg" width="480" height="270" alt="" loading="lazy"><span>Night Ops</span></button></li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="editor">
+  <div class="wrap">
+    <div class="section-title reveal">
+      <h2>It lives in your editor, <em>not a render farm</em>.</h2>
+      <p>Pick from the library, stack effects, drag a slider. The viewport updates while you work, and Movie Render Queue renders exactly what you see.</p>
+    </div>
+    <figure class="editor-clip reveal">
+      <div class="screen wide">
+        <video src="img/editor.mp4" poster="img/editor-poster.jpg" width="1440" height="626" autoplay muted loop playsinline preload="metadata" aria-label="Screen recording of the CINEFX Studio panel in Unreal Engine: effects are added to the stack one by one, then presets are switched, and the viewport changes live"></video>
+      </div>
+      <figcaption>Captured from the Unreal Engine 5.8 editor in real time. The layers and presets were applied by a script so the pacing stays even.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section" id="lighting">
+  <div class="wrap">
+    <div class="section-title reveal">
+      <h2>Light the actor, <em>not the level</em>.</h2>
+      <p>The lighting director builds real Unreal lights around your subject. Character Only mode lights a MetaHuman and leaves the rest of the level alone.</p>
+    </div>
+    <div class="light-layout reveal">
+      <ul class="light-list" aria-label="Lighting presets"><li><button type="button" aria-pressed="true" data-key="rembrandt"><b>Rembrandt</b><small>Key high and to the side, leaving a triangle of light under the far eye.</small></button></li><li><button type="button" aria-pressed="false" data-key="fireside"><b>Fireside</b><small>Low, warm, flickering firelight with a cool night fill and a warm edge.</small></button></li><li><button type="button" aria-pressed="false" data-key="downtown"><b>Downtown Night</b><small>A magenta neon-sign key, cyan street edge from behind and a faint sodium fill.</small></button></li><li><button type="button" aria-pressed="false" data-key="redlantern"><b>Red Lantern</b><small>A deep red lantern glow on the face, saturated shadows and an amber edge.</small></button></li><li><button type="button" aria-pressed="false" data-key="moonlight"><b>Moonlight</b><small>Cool, soft, high moon key with deep shadows and a silver backlight.</small></button></li><li><button type="button" aria-pressed="false" data-key="level"><b>Level lights only</b><small>The same actor with only the level&#x27;s own lights, for comparison.</small></button></li></ul>
+      <div class="portrait-wrap"><div class="screen portrait" id="portrait"><img src="img/light-rembrandt.jpg" width="1280" height="720" alt="MetaHuman lit with the Rembrandt preset" data-key="rembrandt" loading="lazy" class=on><img src="img/light-fireside.jpg" width="1280" height="720" alt="MetaHuman lit with the Fireside preset" data-key="fireside" loading="lazy"><img src="img/light-downtown.jpg" width="1280" height="720" alt="MetaHuman lit with the Downtown Night preset" data-key="downtown" loading="lazy"><img src="img/light-redlantern.jpg" width="1280" height="720" alt="MetaHuman lit with the Red Lantern preset" data-key="redlantern" loading="lazy"><img src="img/light-moonlight.jpg" width="1280" height="720" alt="MetaHuman lit with the Moonlight preset" data-key="moonlight" loading="lazy"><img src="img/light-level.jpg" width="1280" height="720" alt="MetaHuman lit with the Level lights only preset" data-key="level" loading="lazy"></div></div>
+    </div>
+    <div class="facts reveal">
+      <div><strong class="num">93</strong><span>lighting presets, 22 made for portraits</span></div>
+      <div><strong class="num">51</strong><span>gobos in Gobo Studio</span></div>
+      <div><strong class="num">16</strong><span>IES light profiles</span></div>
+      <div><strong>1 click</strong><span>auto three-point and mood variations</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="camera">
+  <div class="wrap">
+    <div class="section-title reveal">
+      <h2>A camera operator that <em>never misses</em> the mark.</h2>
+      <p>Pick an actor and a shot size. The follow camera keeps them on the third, leaves room in the direction they look, and moves with damping so it never snaps.</p>
+    </div>
+    <div class="follow-layout reveal">
+      <div class="screen">
+        <video src="img/follow.mp4" poster="img/follow-poster.jpg" width="640" height="360" autoplay muted loop playsinline aria-label="Follow camera tracking a walking MetaHuman, keeping him on the left third"></video>
+        <span class="thirds" aria-hidden="true"></span>
+        <div class="hud" aria-hidden="true"><span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span><span class="rec">Track · Medium shot</span></div>
+      </div>
+      <ul class="spec-list">
+        <li><b>Five modes</b><span>Tripod, Track, Locked, Orbit and Over-the-Shoulder.</span></li>
+        <li><b>Real shot sizes</b><span>Extreme close-up to Wide, scaled to the character's height.</span></li>
+        <li><b>Feels operated</b><span>Dead zone, damping, look-ahead, wall avoidance, handheld sway and auto eye focus.</span></li>
+        <li><b>Shot Bank</b><span>Coverage of one or two characters in one click, cut together in Sequencer.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="inside">
+  <div class="wrap">
+    <div class="section-title reveal">
+      <h2>185 effects. <em>Every one</em> renders.</h2>
+      <p>Each effect works on any camera, in the viewport and in Movie Render Queue, and re-renders give identical frames.</p>
+    </div>
+    <div class="inventory reveal"><div><strong class="num">29</strong><h3>Lens</h3><p>Anamorphic, halation, chromatic aberration, diffusion, vignettes.</p></div><div><strong class="num">14</strong><h3>Focus &amp; Depth</h3><p>Rack focus, split diopter, tilt-shift, focus breathing.</p></div><div><strong class="num">33</strong><h3>Camera Movement</h3><p>Dolly zoom, whip pan, crash zoom, crane, handheld, steadicam.</p></div><div><strong class="num">21</strong><h3>Motion &amp; Time</h3><p>Speed ramps, long exposure, light trails, freeze frame.</p></div><div><strong class="num">21</strong><h3>Reality Bending</h3><p>Heat haze, liquid warp, digital glitch.</p></div><div><strong class="num">19</strong><h3>Light &amp; Atmosphere</h3><p>Light leaks, neon glow, volumetric rays, flicker.</p></div><div><strong class="num">20</strong><h3>Film &amp; Vintage</h3><p>16mm, 35mm, VHS, scanlines, grain, letterbox.</p></div><div><strong class="num">28</strong><h3>Color &amp; Treatment</h3><p>Teal and orange, bleach bypass, black and white, custom grade.</p></div></div>
+    <p class="works-with reveal"><span>Works with <b>Sequencer</b></span><span><b>Movie Render Queue</b></span><span><b>Blueprint</b></span><span><b>Python</b></span><span>Studio panel with <b>A/B and wipe</b></span></p>
+  </div>
+</section>
+
+<section class="section" id="pricing">
+  <div class="wrap">
+    <div class="pricing reveal">
+      <div>
+        <h2>Pay once. Keep it.</h2>
+        <p class="big-price num">$25<small>one time</small></p>
+        <p class="note">Try everything free for 2 days first. No account needed.</p>
+        <div class="ctas">
+      <a class="btn btn-buy" href="https://buy.polar.sh/polar_cl_odTdWkFlf7uFHRYDc3b5xqJ2LQ4CSzVSsHna625a7qO">Buy once <span class="price">$25</span></a>
+      <a class="btn btn-ghost" href="https://github.com/Cinefxplug/Cinefxplug.github.io/releases/latest"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10M5 8.5l5 5 5-5M4 17h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Try free for 2 days</a>
+    </div>
+      </div>
+      <ul class="checks">
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3.5 10.5l4 4.2L16.5 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>All 185 effects, 93 lighting presets and the follow camera.</b> No tiers.</span></li>
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3.5 10.5l4 4.2L16.5 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Your <b>license key arrives by email</b> straight after checkout.</span></li>
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3.5 10.5l4 4.2L16.5 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Use it on <b>2 computers</b>, and move it any time.</span></li>
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3.5 10.5l4 4.2L16.5 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Works <b>14 days offline</b> between check-ins.</span></li>
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3.5 10.5l4 4.2L16.5 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Games you package are <b>never locked</b>.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap faq-layout">
+    <div class="section-title">
+      <h2>Questions</h2>
+      <p>Something else? Ask on <a href="https://github.com/Cinefxplug/Cinefxplug.github.io/issues">GitHub Issues</a>.</p>
+    </div>
+    <div class="faq"><details><summary>What happens after the 2 free days?<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v14M3 10h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></summary><div class="answer"><p>The CINEFX panels and effects lock until you enter a license key. Your project and everything you made are not touched. Buy a key, paste it into <code>Window → CINEFX License</code> and everything comes back.</p></div></details><details><summary>Do I need to sign up for the trial?<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v14M3 10h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></summary><div class="answer"><p>No. Download the zip, put the <code>CineFX</code> folder into your project's <code>Plugins</code> folder and open the project. The 2 days start the first time the editor loads CINEFX.</p></div></details><details><summary>Will games I package with CINEFX stop working?<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v14M3 10h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></summary><div class="answer"><p>No. The license is only checked inside the Unreal editor. Packaged games and builds are never locked, even after the trial ends.</p></div></details><details><summary>How many computers can I use it on?<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v14M3 10h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></summary><div class="answer"><p>One license works on 2 computers at the same time. To move it, press <b>Deactivate</b> in the CINEFX License window on the old computer, or free the seat in the <a href="https://polar.sh/cinefx-plugin/portal">customer portal</a>.</p></div></details><details><summary>Does it need the internet?<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v14M3 10h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></summary><div class="answer"><p>Only to activate. After that CINEFX checks in now and then, and keeps working for 14 days offline between check-ins.</p></div></details><details><summary>Which Unreal versions are supported?<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v14M3 10h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></summary><div class="answer"><p>Unreal Engine 5.8 on Windows 64-bit. It comes precompiled, so Blueprint-only projects work and nothing needs compiling.</p></div></details><details><summary>Do the effects show up in the final render?<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v14M3 10h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></summary><div class="answer"><p>Yes. Effects run as GPU passes on the camera and match between the editor viewport and Movie Render Queue. Every image on this page is a Movie Render Queue frame.</p></div></details><details><summary>I lost my license key.<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v14M3 10h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></summary><div class="answer"><p>Open the <a href="https://polar.sh/cinefx-plugin/portal">customer portal</a> with the email you bought with. Your key and receipt are there.</p></div></details></div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap reveal">
+    <h2>Your next shot could look like <em style="font-style:normal;color:var(--amber)">this</em>.</h2>
+    <p>Two days free. Then $25, once.</p>
+    <div class="ctas">
+      <a class="btn btn-buy" href="https://buy.polar.sh/polar_cl_odTdWkFlf7uFHRYDc3b5xqJ2LQ4CSzVSsHna625a7qO">Buy once <span class="price">$25</span></a>
+      <a class="btn btn-ghost" href="https://github.com/Cinefxplug/Cinefxplug.github.io/releases/latest"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10M5 8.5l5 5 5-5M4 17h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Try free for 2 days</a>
+    </div>
+  </div>
+</section>
+<script type="application/json" id="looks-data">{"epic": {"name": "Epic Cinema", "desc": "Anamorphic blockbuster: scope matte, teal-orange grade, blue streaks, clean 35mm grain and soft halation.", "layers": ["Anamorphic Lens", "Anamorphic Streaks", "Halation", "Teal and Orange", "35mm Modern", "Letterbox 2.39:1"]}, "vintage": {"name": "Vintage Film", "desc": "A worn 1970s release print: faded stock, scratches, dust, weave, halation and a warm light leak.", "layers": ["35mm Vintage", "Retro Film Grade", "Halation", "Light Leak", "Edge Softness", "Lens Vignette"]}, "dream": {"name": "Dream Sequence", "desc": "Soft and ethereal: diffusion, glow, pastel split tones, drifting light leaks and gentle ghosting.", "layers": ["Soft Focus", "Glow", "Edge Softness", "Liquid Warp", "Ghosting Trails", "Split Toning", "Light Leak"]}, "thriller": {"name": "Psychological Thriller", "desc": "Uneasy and cold: desaturated grade, crushed blacks, a held dutch angle, tunnel vignette and nervous flicker.", "layers": ["Dutch Angle Roll", "Desaturated Cinema", "Crushed Blacks", "Chromatic Aberration", "Tunnel Vignette", "Light Flicker", "Film Grain"]}, "musicvideo": {"name": "Music Video", "desc": "High energy: cross-processed colour, RGB split, neon, beat pulses, choppy stutter and light leaks.", "layers": ["Chromatic Aberration", "Neon Glow", "Exposure Pulse", "Light Leak", "Frame Stutter", "Cross Processing"]}, "scifi": {"name": "Sci-Fi Reality", "desc": "Cool, engineered future: blue anamorphic streaks, neon glow, rare signal glitches and soft volumetric light.", "layers": ["Anamorphic Lens", "Anamorphic Flare", "Neon Glow", "Volumetric Light Rays", "Chromatic Aberration", "Digital Glitch", "Color Temperature Shift", "Letterbox 2.39:1"]}, "luxury": {"name": "Luxury Commercial", "desc": "Polished and premium: shallow focus, creamy highlight diffusion, warm clean grade and a slow steadicam float.", "layers": ["Steadicam Float", "Shallow Focus", "Highlight Diffusion", "Bloom", "Anamorphic Streaks", "Custom Grade"]}, "western": {"name": "Golden Western", "desc": "Sun-bleached warmth, sun glare, heat haze and dusty 35mm.", "layers": ["Color Temperature Shift", "Sun Glare", "Heat Haze", "35mm Vintage", "Letterbox 2.39:1"]}, "nightops": {"name": "Night Ops", "desc": "Military night vision with sensor noise and scanlines.", "layers": ["Night Vision", "CRT Scanlines", "Handheld Camera"]}}</script>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <span>CINEFX for Unreal Engine 5.8 · Windows 64-bit · Payments and license keys by Polar</span>
+    <ul>
+      <li><a href="https://github.com/Cinefxplug/Cinefxplug.github.io/tree/main/docs">Docs</a></li>
+      <li><a href="https://polar.sh/cinefx-plugin/portal">Manage my license</a></li>
+      <li><a href="https://github.com/Cinefxplug/Cinefxplug.github.io/issues">Support</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="js/site.js" defer></script>
+</body>
+</html>
