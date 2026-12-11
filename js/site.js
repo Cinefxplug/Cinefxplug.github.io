@@ -15,37 +15,36 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  // Hero reel: cycles looks, tabs jump to one.
-  var reel = document.getElementById('reel');
-  if (reel) {
-    var imgs = reel.querySelectorAll('img');
+  // Hero reel: one video of nine looks; tabs follow playback and seek to a look.
+  var reelVid = document.getElementById('reel-video');
+  if (reelVid) {
     var tabs = document.querySelectorAll('.reel-tabs button');
     var nameEl = document.getElementById('reel-name');
     var tcEl = document.getElementById('reel-tc');
-    var cur = 0, timer = null, start = Date.now();
-    function show(i) {
-      imgs[cur].classList.remove('on');
+    var seg = parseFloat(reelVid.dataset.seg) || 2.5, cur = 0;
+    var pad = function (n) { return (n < 10 ? '0' : '') + n; };
+    function mark(i) {
+      if (i === cur) return;
       tabs[cur].setAttribute('aria-pressed', 'false');
       cur = i;
-      imgs[cur].classList.add('on');
       tabs[cur].setAttribute('aria-pressed', 'true');
-      nameEl.textContent = imgs[cur].dataset.name;
+      nameEl.textContent = tabs[cur].textContent;
     }
-    function play() {
-      clearInterval(timer);
-      if (!reduce) timer = setInterval(function () { show((cur + 1) % imgs.length); }, 2600);
+    function tick() {
+      var t = reelVid.currentTime;
+      mark(Math.min(tabs.length - 1, Math.floor(t / seg)));
+      var f = Math.floor(t * 24), s = Math.floor(f / 24);
+      tcEl.textContent = '00:00:' + pad(s) + ':' + pad(f % 24);
     }
+    reelVid.addEventListener('timeupdate', tick);
+    if (!reduce) (function loop() { tick(); requestAnimationFrame(loop); })();
     tabs.forEach(function (t) {
-      t.addEventListener('click', function () { show(+t.dataset.i); play(); });
+      t.addEventListener('click', function () {
+        reelVid.currentTime = +t.dataset.i * seg + 0.05;
+        tick();
+        if (!reduce) reelVid.play();
+      });
     });
-    play();
-    if (!reduce) {
-      setInterval(function () {
-        var f = Math.floor((Date.now() - start) / (1000 / 24));
-        var s = Math.floor(f / 24), p = function (n) { return (n < 10 ? '0' : '') + n; };
-        tcEl.textContent = '00:' + p(Math.floor(s / 60) % 60) + ':' + p(s % 60) + ':' + p(f % 24);
-      }, 1000 / 24);
-    }
   }
 
   // Before/after wipe.
