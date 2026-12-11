@@ -138,9 +138,9 @@
     </div>
     <div class="follow-layout reveal">
       <div class="screen">
-        <video src="img/follow.mp4" poster="img/follow-poster.jpg" width="1280" height="720" autoplay muted loop playsinline aria-label="Follow camera tracking a walking MetaHuman, keeping him on the right third with room to walk into"></video>
+        <video id="follow-video" src="img/follow.mp4" poster="img/follow-poster.jpg" width="1280" height="720" autoplay muted loop playsinline data-seg="4" data-labels="Tripod · Full shot|Track · Medium shot|Orbit · Medium close-up|Locked · Close-up" aria-label="A MetaHuman walking in daylight, filmed by four CINEFX follow cameras in turn: tripod full shot, tracking medium shot, orbiting medium close-up and locked close-up"></video>
         <span class="thirds" aria-hidden="true"></span>
-        <div class="hud" aria-hidden="true"><span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span><span class="rec">Track · Medium shot</span></div>
+        <div class="hud" aria-hidden="true"><span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span><span class="rec" id="follow-label">Tripod · Full shot</span></div>
       </div>
       <ul class="spec-list">
         <li><b>Five modes</b><span>Tripod, Track, Locked, Orbit and Over-the-Shoulder.</span></li>

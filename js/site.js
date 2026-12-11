@@ -47,6 +47,17 @@
     });
   }
 
+  // Follow camera reel: the HUD names the mode of the shot on screen.
+  var fv = document.getElementById('follow-video');
+  var fl = document.getElementById('follow-label');
+  if (fv && fl) {
+    var labels = fv.dataset.labels.split('|'), fseg = parseFloat(fv.dataset.seg) || 4;
+    fv.addEventListener('timeupdate', function () {
+      var l = labels[Math.min(labels.length - 1, Math.floor(fv.currentTime / fseg))];
+      if (fl.textContent !== l) fl.textContent = l;
+    });
+  }
+
   // Before/after wipe.
   var wipe = document.getElementById('wipe');
   if (wipe) {
