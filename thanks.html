@@ -60,6 +60,18 @@
     </ol>
   </div>
 </section>
+<section class="section" id="render" style="padding-bottom:var(--section)">
+  <div class="wrap">
+    <div class="section-title"><h2>Render your film in <em>five steps</em>.</h2><p>CINEFX renders through Unreal's own Movie Render Queue, exactly as it looks in the viewport.</p></div>
+    <ol class="steps">
+      <li><div><b>Set up the shot</b><p>In <code>Window → CINEFX Studio</code>, click <b>New CINEFX Camera</b> and pick a look. Light your character in <code>Window → CINEFX Lighting</code>. To follow a character, right-click it and choose <b>CINEFX → Follow with a CINEFX Camera</b>.</p></div></li>
+      <li><div><b>Put the camera in a Level Sequence</b><p>Create a Level Sequence, add your CINEFX camera and make sure the <b>Camera Cuts</b> track uses it. The <b>Shot Bank</b> does this for you and cuts the shots straight into Sequencer.</p></div></li>
+      <li><div><b>Open Movie Render Queue</b><p>Go to <code>Window → Cinematics → Movie Render Queue</code>, click <b>+ Render</b> and pick your sequence.</p></div></li>
+      <li><div><b>Choose the settings</b><p>Set the output folder, resolution and format (PNG or EXR frames, or a video format such as Apple ProRes). Add <b>Anti-aliasing</b> with a sample count of 4 or more and at least 8 engine warm-up frames.</p></div></li>
+      <li><div><b>Press Render (Local)</b><p>CINEFX switches to its final quality on its own: Ultra effects and Cinematic lighting. Grain and flicker are the same on every re-render. Avoid the <i>High Resolution</i> (tiled) setting, which splits screen effects like vignette and lens flares into tiles.</p></div></li>
+    </ol>
+  </div>
+</section>
 </main>
 <footer class="foot">
   <div class="wrap">
